@@ -1,0 +1,11 @@
+C:\Users\HP Usuario\OneDrive\Documents\SCI-PROYECTO-FUND-ALGORITMOS\PROYECTO\PROYECTO\bin\Debug\PROYECTO.exe.config
+C:\Users\HP Usuario\OneDrive\Documents\SCI-PROYECTO-FUND-ALGORITMOS\PROYECTO\PROYECTO\bin\Debug\PROYECTO.exe
+C:\Users\HP Usuario\OneDrive\Documents\SCI-PROYECTO-FUND-ALGORITMOS\PROYECTO\PROYECTO\bin\Debug\PROYECTO.pdb
+C:\Users\HP Usuario\OneDrive\Documents\SCI-PROYECTO-FUND-ALGORITMOS\PROYECTO\PROYECTO\bin\Debug\SEGURIDAD.dll
+C:\Users\HP Usuario\OneDrive\Documents\SCI-PROYECTO-FUND-ALGORITMOS\PROYECTO\PROYECTO\bin\Debug\SEGURIDAD.pdb
+C:\Users\HP Usuario\OneDrive\Documents\SCI-PROYECTO-FUND-ALGORITMOS\PROYECTO\PROYECTO\obj\Debug\PROYECTO.csproj.AssemblyReference.cache
+C:\Users\HP Usuario\OneDrive\Documents\SCI-PROYECTO-FUND-ALGORITMOS\PROYECTO\PROYECTO\obj\Debug\PROYECTO.csproj.CoreCompileInputs.cache
+C:\Users\HP Usuario\OneDrive\Documents\SCI-PROYECTO-FUND-ALGORITMOS\PROYECTO\PROYECTO\obj\Debug\PROYECTO.csproj.Up2Date
+C:\Users\HP Usuario\OneDrive\Documents\SCI-PROYECTO-FUND-ALGORITMOS\PROYECTO\PROYECTO\obj\Debug\PROYECTO.exe
+C:\Users\HP Usuario\OneDrive\Documents\SCI-PROYECTO-FUND-ALGORITMOS\PROYECTO\PROYECTO\obj\Debug\PROYECTO.pdb
+C:\Users\HP Usuario\OneDrive\Documents\SCI-PROYECTO-FUND-ALGORITMOS\PROYECTO\PROYECTO\obj\Debug\PROYECTO.exe.config

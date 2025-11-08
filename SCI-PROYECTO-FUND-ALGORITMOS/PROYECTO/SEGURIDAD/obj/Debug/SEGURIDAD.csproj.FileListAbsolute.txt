@@ -1,0 +1,6 @@
+C:\Users\HP Usuario\OneDrive\Documents\SCI-PROYECTO-FUND-ALGORITMOS\PROYECTO\SEGURIDAD\bin\Debug\SEGURIDAD.dll
+C:\Users\HP Usuario\OneDrive\Documents\SCI-PROYECTO-FUND-ALGORITMOS\PROYECTO\SEGURIDAD\bin\Debug\SEGURIDAD.pdb
+C:\Users\HP Usuario\OneDrive\Documents\SCI-PROYECTO-FUND-ALGORITMOS\PROYECTO\SEGURIDAD\obj\Debug\SEGURIDAD.csproj.AssemblyReference.cache
+C:\Users\HP Usuario\OneDrive\Documents\SCI-PROYECTO-FUND-ALGORITMOS\PROYECTO\SEGURIDAD\obj\Debug\SEGURIDAD.csproj.CoreCompileInputs.cache
+C:\Users\HP Usuario\OneDrive\Documents\SCI-PROYECTO-FUND-ALGORITMOS\PROYECTO\SEGURIDAD\obj\Debug\SEGURIDAD.dll
+C:\Users\HP Usuario\OneDrive\Documents\SCI-PROYECTO-FUND-ALGORITMOS\PROYECTO\SEGURIDAD\obj\Debug\SEGURIDAD.pdb
